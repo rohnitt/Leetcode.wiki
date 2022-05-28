@@ -1,0 +1,1 @@
+1675: min deviation in array https://leetcode.com/submissions/detail/709292398/
